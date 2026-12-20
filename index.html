@@ -97,6 +97,19 @@ header.top{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px}
 .top-giants small{font-size:11px;font-weight:600;color:var(--muted)}
 .top-giants:hover{color:var(--red)}
 @media (max-width:400px){.top-giants{padding:2px 9px}}
+/* 좁은 폰(아이폰 등)에서 필터·롯데·날씨가 한 줄에 다 들어가도록 줄여요 */
+@media (max-width:440px){
+  .top-row{gap:6px}
+  .filter{padding:3px 2px 3px 9px;gap:3px}
+  .filter select{padding:4px 2px;font-size:15px}
+  .top-giants{padding:2px 8px}
+  .top-wx{padding:2px 9px;gap:2px 4px}
+  .top-wx .lab-w{display:none}
+  .top-wx .loc{padding-right:5px}
+}
+@media (max-width:440px){.filter>svg.i{display:none}.filter{padding-left:6px}}
+@media (max-width:360px){.top-giants{padding:2px 6px}.top-wx{padding:2px 7px}}
+@media (max-width:340px){.top-wx small{display:none}}
 
 .notice{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--muted)}
 .notice b{color:var(--ink)}
