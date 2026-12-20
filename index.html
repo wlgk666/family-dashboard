@@ -93,6 +93,10 @@ header.top{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px}
 @media (max-width:340px){.top-wx{grid-template-columns:auto auto auto}.top-wx svg.i,.top-wx .lab-w{display:none}}
 .top-wx .loc{grid-row:span 2;display:flex;flex-direction:column;align-items:center;gap:1px;font-size:11px;font-weight:600;color:var(--muted);padding-right:7px;margin-right:1px;border-right:1px solid var(--line);line-height:1.1}
 .top-wx[hidden]{display:none}
+.top-giants{align-self:stretch;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:2px 12px;color:var(--ink);white-space:nowrap;line-height:1.15;font-size:12px;font-weight:700}
+.top-giants small{font-size:11px;font-weight:600;color:var(--muted)}
+.top-giants:hover{color:var(--red)}
+@media (max-width:400px){.top-giants{padding:2px 9px}}
 
 .notice{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:12px 14px;font-size:14px;color:var(--muted)}
 .notice b{color:var(--ink)}
@@ -524,6 +528,7 @@ body.lock{position:fixed;left:0;right:0;width:100%;overflow:hidden}
     <div class="grow"></div>
     <div class="top-row">
       <label class="filter"><svg class="i" style="width:18px;height:18px"><use href="#i-people"/></svg><select id="filter" aria-label="누구 보기"></select></label>
+      <a class="top-giants" id="top-giants" href="https://m.sports.naver.com/kbaseball/schedule/index?category=kbo&amp;teamCode=LT" target="_blank" rel="noopener" aria-label="롯데자이언츠 경기 일정 보기 (새 창)">⚾ 롯데<small>경기 일정</small></a>
       <a class="top-wx" id="top-wx" href="https://www.weather.go.kr/w/index.do" target="_blank" rel="noopener" hidden></a>
     </div>
   </header>
